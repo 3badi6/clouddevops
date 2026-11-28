@@ -1,10 +1,10 @@
-from flask import Flask, jsonify
+\from flask import Flask, jsonify
 
 app = Flask(__name__)
 
 @app.get("/")
 def home():
-    return "<h1>Cloud DevOps Mini-Project</h1><p>Application deployed successfully!</p>"
+    return "<h1>Cloud DevOps Mini-Project</h1><p>Application Version 2 - Automatically Deployed!</p>"
 
 @app.get("/health")
 def health():
